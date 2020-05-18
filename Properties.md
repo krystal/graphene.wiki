@@ -1,0 +1,33 @@
+## flags
+
+`highlight_enabled` (_boolean_) - when set to true, an information panel and visual indicators are displayed as the user moves the cursor over the graph
+
+`scroll_enabled` (_boolean_) - when set to true, and only a subset of data is being displayed, the user can scroll the graph horizontally
+
+`zoom_enabled` (_boolean_) - when set to true, users can define their own viewport that displays a subset of data
+
+## x-axis
+
+`min` (_integer_) - the start of the x_axis viewport, defaults to zero if not set
+
+`max` (_integer_) - the end of the x_axis viewport, defaults to the length of the data minus one
+
+## y-axis
+
+`min` (_integer_) - the start of the y_axis, defaults to zero if not set
+
+`max` (_integer_) - the end of the y_axis, defaults to a calculated value if not set
+
+`label_prefix` (_string_) - text to be placed at the start of each label on the y_axis
+
+`label_suffix` (_array_) - text to be placed at the end of each label on the y_axis
+
+Label suffixes are defined as arrays for flexibility. Each member of the array is in turn another array, consisting of two elements. The first element is an integer that defines the exclusive upper limit that the suffix should be applied to and the second element is a string, the suffix itself.
+
+If the suffix is to be applied indiscriminately to each label then, in the case of things like percentages:
+
+`[[0, "%"]`
+
+Otherwise, if different suffixes should be applied based on the value of the label on the y_axis, like bytes:
+
+`[[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]`
