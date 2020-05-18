@@ -1,4 +1,6 @@
-## flags
+## Fields
+
+### flags
 
 `highlight_enabled` (_boolean_) - when set to true, an information panel and visual indicators are displayed as the user moves the cursor over the graph
 
@@ -6,13 +8,13 @@
 
 `zoom_enabled` (_boolean_) - when set to true, users can define their own viewport that displays a subset of data
 
-## x-axis
+### x-axis
 
 `min` (_integer_) - the start of the x_axis viewport, defaults to zero if not set
 
 `max` (_integer_) - the end of the x_axis viewport, defaults to the length of the data minus one
 
-## y-axis
+### y-axis
 
 `min` (_integer_) - the start of the y_axis, defaults to zero if not set
 
@@ -31,3 +33,5 @@ If the suffix is to be applied indiscriminately to each label then, in the case 
 Otherwise, if different suffixes should be applied based on the value of the label on the y_axis, like bytes:
 
 `[[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]`
+
+## Example
