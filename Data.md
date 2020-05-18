@@ -1,5 +1,7 @@
 ## Fields
 
+JSON is used to set the data displayed on the graph.
+
 `names` (_array_) - names of the datasets
 
 `x` (_array_) - array of arrays, each array consisting of two elements, the short name (displayed on the axis label) and the long name (displayed in the information panel)
