@@ -24,14 +24,33 @@
 
 `label_suffix` (_array_) - text to be placed at the end of each label on the y_axis
 
-Label suffixes are defined as arrays for flexibility. Each member of the array is in turn another array, consisting of two elements. The first element is an integer that defines the exclusive upper limit that the suffix should be applied to and the second element is a string, the suffix itself.
-
-If the suffix is to be applied indiscriminately to each label then, in the case of things like percentages:
-
-`[[0, "%"]`
-
-Otherwise, if different suffixes should be applied based on the value of the label on the y_axis, like bytes:
-
-`[[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]`
+>Label suffixes are defined as arrays for flexibility. Each member of the array is in turn another array, consisting of two elements. The first element is an integer that defines the exclusive upper limit that the suffix should be applied to and the second element is a string, the suffix itself.
+>
+>If the suffix is to be applied indiscriminately to each label then, in the case of things like percentages:
+>
+>`[[0, "%"]`
+>
+>Otherwise, if different suffixes should be applied based on the value of the label on the y_axis, like bytes:
+>
+>`[[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]`
 
 ## Example
+
+```
+{
+    "flags": {
+        "highlight_enabled": true,
+        "scroll_enabled": true,
+        "zoom_enabled": true
+    },
+    "x_axis": {
+        "min": 7,
+        "max": 14
+    },
+    "y_axis": {
+        "min": 10,
+        "max": 40,
+        "label_suffix": [[0, "°C"]]
+    }
+}
+```
