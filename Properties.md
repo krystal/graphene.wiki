@@ -1,5 +1,7 @@
 ## Fields
 
+JSON is used to define the properties of the graph. When any required properties are absent defaults will be provided. When no properties are defined at all, the graph has a viewport that spans the entire dataset, labels on the y axis without units and all user interaction disabled, which may be preferable for some applications.
+
 ### flags
 
 `highlight_enabled` (_boolean_) - when set to true, an information panel and visual indicators are displayed as the user moves the cursor over the graph
