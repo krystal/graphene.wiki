@@ -7,6 +7,7 @@ CSS variables are used to define styles for the graph. When any required styles 
 The alpha value to apply to colours used in the graph (_decimal_):
 
 ```
+--alphas-background: 0.5;
 --alphas-information-panel: 0.75;
 --alphas-selection-box: 0.25;
 --alphas-under-graph: 0.5;
@@ -26,6 +27,7 @@ The colour used to draw components of the graph (_hex colour_):
 --colours-information-sentences: #FFFFFF;
 --colours-selection-box: #00FF00;
 
+--colours-data-axis: #E0DEFF;
 --colours-data-0: #038FFB;
 --colours-data-1: #04E395;
 --colours-data-2: #FEB01A;
