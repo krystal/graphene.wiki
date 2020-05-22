@@ -32,7 +32,7 @@ JSON is used to define the properties of the graph. When any required properties
 >
 >`[[0, "%"]`
 >
->Otherwise, if different suffixes should be applied based on the value of the label on the y_axis, like bytes:
+>Otherwise, if different suffixes should be applied based on the value of the label on the y_axis, like bytes per second:
 >
 >`[[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]`
 
