@@ -2,7 +2,11 @@
 
 ### GrapheneEngine
 
-`addLinegraph(element, properties, data)` - adds a linegraph to the engine that is positioned in _element_ with defined _properties_, displaying _data_
+`addLinegraph(element, properties, data, axisFormatter, informationFormatter)` - adds a linegraph to the engine that is positioned in _element_ with defined _properties_, displaying _data_, axis labels formatting (dependent on interval) handled by _axisFormatter_ and information label formatting handled by _informationFormatter_
+
+>`axisFormatter(value, interval)` - value is the raw X value, interval is the distance between this label and the next one on the X axis, function should return a string to be displayed below the X axis
+>
+>`labelFormatter(value)` - value is the raw X value, function should return a string to be displayed on the information panel
 
 `render` - draws all graphs that have been added to the engine but have not yet been drawn
 
@@ -18,7 +22,7 @@
 
 ```
 {
-    "x":[["Mon", "Monday 18th"], ["Tue", "Tuesday 19th"], ["Wed", "Wednesday 20th"], ["Thu", "Thursday 21st"]],
+    "x":["Mon", "Tue", "Wed", "Thu"],
     "y":[[1, 2, 2, 3], [23, 26, 25, 26], [13, 14, 20, 18]]
 }
 ```
@@ -29,7 +33,7 @@
 
 ```
 {
-    "names": ["Svalbard","Faro","Fort William"],
+    "names": ["Svalbard", "Faro", "Fort William"],
     "y":[[1, 2, 2, 3], [23, 26, 25, 26], [13, 14, 20, 18]]
 }
 ```
