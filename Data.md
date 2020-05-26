@@ -4,7 +4,9 @@ JSON is used to set the data displayed on the graph.
 
 `names` (_array_) - names of the datasets
 
-`x` (_array_) - array of arrays, each array consisting of two elements, the short name (displayed on the axis label) and the long name (displayed in the information panel)
+`x` (_array_) - x values
+
+>If you're satisfied with displaying the same data on the axis (independent of the interval) and information labels then X values can be strings. However, if you're intending to supply axis or information formatters then they need to be integers.
 
 `y` (_array_) - array of arrays, each array contains all of the y values for a dataset
 
@@ -12,8 +14,8 @@ JSON is used to set the data displayed on the graph.
 
 ```
 {
-    "names": ["Svalbard","Faro","Fort William"],
-    "x":[["Mon", "Monday 18th"], ["Tue", "Tuesday 19th"], ["Wed", "Wednesday 20th"], ["Thu", "Thursday 21st"]],
+    "names": ["Svalbard", "Faro", "Fort William"],
+    "x":["Mon", "Tue", "Wed", "Thu"],
     "y":[[1, 2, 2, 3], [23, 26, 25, 26], [13, 14, 20, 18]]
 }
 ```
