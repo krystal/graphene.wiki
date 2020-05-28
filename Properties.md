@@ -18,6 +18,8 @@ JSON is used to define the properties of the graph. When any required properties
 
 ### y-axis
 
+`base` (_integer_) - the base of the number system used on the y_axis, defaults to 10 if not set
+
 `min` (_integer_) - the start of the y_axis, defaults to zero if not set
 
 `max` (_integer_) - the end of the y_axis, defaults to a calculated value if not set
