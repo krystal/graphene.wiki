@@ -60,6 +60,7 @@ The radius used to draw circles on the graph (_decimal_):
 ```
 --radii-data-highlight-indicator: 4;
 --radii-highlight-indicator: 2;
+--radii-information-panel-border: 10;
 ```
 
 ### Widths
