@@ -28,11 +28,15 @@ The colour used to draw components of the graph (_hex colour_):
 --colours-selection-box: #00FF00;
 
 --colours-data-axis: #E0DEFF;
---colours-data-0: #038FFB;
---colours-data-1: #04E395;
---colours-data-2: #FEB01A;
---colours-data-3: #FF4560;
---colours-data-4: #765DD0;
+--colours-data-0: #FF0000;
+--colours-data-1: #00FF00;
+--colours-data-2: #0000FF;
+--colours-data-3: #FFFF00;
+
+--colours-data-stop-0: #FFFF00;
+--colours-data-stop-1: #0000FF;
+--colours-data-stop-2: #00FF00;
+--colours-data-stop-3: #FF0000;
 ```
 
 ### Fonts
