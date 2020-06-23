@@ -10,6 +10,10 @@ JSON is used to define the properties of the graph. When any required properties
 
 `zoom_enabled` (_boolean_) - when set to true, users can define their own viewport that displays a subset of data
 
+`graph_gradient_colour` (_boolean_) - when set to true, the gradient under the graph will fade to another colour, rather than transparent
+
+`graph_gradient_horizontal` (_boolean_) - when set to true, the gradient under the graph will go from left to right rather than top to bottom
+
 ### x-axis
 
 `min` (_integer_) - the start of the x_axis viewport, defaults to zero if not set
@@ -45,7 +49,9 @@ JSON is used to define the properties of the graph. When any required properties
     "flags": {
         "highlight_enabled": true,
         "scroll_enabled": true,
-        "zoom_enabled": true
+        "zoom_enabled": true,
+        "graph_gradient_colour": true,
+        "graph_gradient_horizontal": true
     },
     "x_axis": {
         "min": 7,
