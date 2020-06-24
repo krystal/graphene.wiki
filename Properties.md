@@ -14,13 +14,13 @@ JSON is used to define the properties of the graph. When any required properties
 
 `graph_gradient_horizontal` (_boolean_) - when set to true, the gradient under the graph will go from left to right rather than top to bottom
 
-### x-axis
+### x_axis
 
 `min` (_integer_) - the start of the x_axis viewport, defaults to zero if not set
 
 `max` (_integer_) - the end of the x_axis viewport, defaults to the length of the data minus one
 
-### y-axis
+### y_axis
 
 `base` (_integer_) - the base of the number system used on the y_axis, defaults to 10 if not set
 
@@ -31,6 +31,14 @@ JSON is used to define the properties of the graph. When any required properties
 `label_prefix` (_string_) - text to be placed at the start of each label on the y_axis
 
 `label_suffix` (_array_) - text to be placed at the end of each label on the y_axis
+
+### u_axis
+
+`base` (_integer_) - the base of the number system used on the u_axis, defaults to 10 if not set
+
+`label_prefix` (_string_) - text to be placed at the start of each label on the u_axis
+
+`label_suffix` (_array_) - text to be placed at the end of each label on the u_axis
 
 >Label suffixes are defined as arrays for flexibility. Each member of the array is in turn another array, consisting of two elements. The first element is an integer that defines the exclusive upper limit that the suffix should be applied to and the second element is a string, the suffix itself.
 >
