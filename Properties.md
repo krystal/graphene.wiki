@@ -58,8 +58,10 @@ JSON is used to define the properties of the graph. When any required properties
         "max": 14
     },
     "y_axis": {
+        "base": 10,
         "min": 10,
         "max": 40,
+        "label_prefix": "",
         "label_suffix": [[0, "°C"]]
     }
 }
