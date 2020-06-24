@@ -10,12 +10,15 @@ JSON is used to set the data displayed on the graph.
 
 `y` (_array_) - array of arrays, each array contains all of the y values for a dataset
 
+`u` (_array_) - array of arrays, each array contains all of the u values for a dataset
+
 ## Example
 
 ```
 {
     "names": ["Svalbard", "Faro", "Fort William"],
     "x":["Mon", "Tue", "Wed", "Thu"],
-    "y":[[1, 2, 2, 3], [23, 26, 25, 26], [13, 14, 20, 18]]
+    "y":[[23, 26, 25, 26], [13, 14, 20, 18]],
+    "u":[[1, 2, 2, 3]]
 }
 ```
