@@ -14,6 +14,10 @@ JSON is used to define the properties of the graph. When any required properties
 
 `graph_gradient_horizontal` (_boolean_) - when set to true, the gradient under the graph will go from left to right rather than top to bottom
 
+`hide_horizontal_axis` (_boolean_) - when set to true, the x-axis labels will not be shown
+
+`hide_vertical_axes` (_boolean_) - when set to true, the y-axis and u-axis labels will not be shown
+
 ### x_axis
 
 `min` (_integer_) - the start of the x_axis viewport, defaults to zero if not set
@@ -59,7 +63,9 @@ JSON is used to define the properties of the graph. When any required properties
         "scroll_enabled": true,
         "zoom_enabled": true,
         "graph_gradient_colour": true,
-        "graph_gradient_horizontal": true
+        "graph_gradient_horizontal": true,
+        "hide_horizontal_axis": true,
+        "hide_vertical_axes": true
     },
     "x_axis": {
         "min": 7,
