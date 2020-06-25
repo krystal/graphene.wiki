@@ -55,8 +55,6 @@ The font family, size and weight used to draw labels on the graph (_string_, _in
 --fonts-information-sentences-weight: normal;
 ```
 
->If you don't want the axes labels to be drawn then set `--fonts-axes-labels-size` to zero.
-
 ### Radii
 
 The radius used to draw circles on the graph (_decimal_):
