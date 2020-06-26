@@ -62,6 +62,7 @@ JSON is used to define the properties of the graph. When any required properties
 
 ```
 {
+    "graph_drawing_method": "splines",
     "flags": {
         "highlight_enabled": true,
         "scroll_enabled": true,
