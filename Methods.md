@@ -12,6 +12,8 @@
 
 `getGraph(element)` - retrieves a graph positioned in _element_
 
+`removeGraph(element)` - removes a graph positioned in _element_
+
 ### GrapheneLinegraph
 
 `updateData(data, properties)` - replaces _data_, replaces _properties_ (if supplied) and redraws the graph
