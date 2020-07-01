@@ -22,6 +22,8 @@ JSON is used to define the properties of the graph. When any required properties
 
 `hide_vertical_axes` (_boolean_) - when set to true, the y-axis and u-axis labels will not be shown
 
+`show_data_points` (_boolean_) - when set to true, each data point will be shown on the graph
+
 ### x_axis
 
 `min` (_integer_) - the start of the x_axis viewport, defaults to zero if not set
@@ -70,7 +72,8 @@ JSON is used to define the properties of the graph. When any required properties
         "graph_gradient_colour": true,
         "graph_gradient_horizontal": true,
         "hide_horizontal_axis": true,
-        "hide_vertical_axes": true
+        "hide_vertical_axes": true,
+        "show_data_points": true
     },
     "x_axis": {
         "min": 7,
