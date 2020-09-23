@@ -6,7 +6,7 @@
 
 >`axisFormatter(value, interval)` - value is the raw X value, interval is the distance between this label and the next one on the X axis, function should return a string to be displayed below the X axis
 >
->`labelFormatter(value)` - value is the raw X value, function should return a string to be displayed on the information panel
+>`informationFormatter(value)` - value is the raw X value, function should return a string to be displayed on the information panel
 
 `render` - draws all graphs that have been added to the engine but have not yet been drawn
 
