@@ -2,7 +2,15 @@
 
 JSON is used to set the data displayed on the graph.
 
-`names` (_array_) - names of the datasets
+`names` (_array_ or _hash_) - names of the datasets
+
+>When using an array, list the names of the Y datasets followed by the names of the U datasets:
+>
+>"names": ["Svalbard", "Faro", "Fort William"]
+>
+>When using a hash, specify the names separately:
+>
+>"names": {"y: ["Svalbard", "Faro"], "u": ["Fort William"]}
 
 `x` (_array_) - x values
 
