@@ -50,6 +50,8 @@ JSON is used to define the properties of the graph. When any required properties
 
 `label_suffix` (_array_) - text to be placed at the end of each label on the u_axis
 
+`decimal_places` (_integer_) - the maximum number of decimal places to display on a u_axis label, defaults to 0 if not set
+
 >Label suffixes are defined as arrays for flexibility. Each member of the array is in turn another array, consisting of two elements. The first element is an integer that defines the exclusive upper limit that the suffix should be applied to and the second element is a string, the suffix itself.
 >
 >If the suffix is to be applied indiscriminately to each label then, in the case of things like percentages:
@@ -85,6 +87,12 @@ JSON is used to define the properties of the graph. When any required properties
         "max": 40,
         "label_prefix": "",
         "label_suffix": [[0, "°C"]]
+    }
+    "u_axis": {
+        "base": 2,
+        "label_prefix": "",
+        "label_suffix": [[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"],
+        "decimal_places": 3
     }
 }
 ```
