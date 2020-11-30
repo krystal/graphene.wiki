@@ -87,11 +87,11 @@ JSON is used to define the properties of the graph. When any required properties
         "max": 40,
         "label_prefix": "",
         "label_suffix": [[0, "°C"]]
-    }
+    },
     "u_axis": {
         "base": 2,
         "label_prefix": "",
-        "label_suffix": [[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"],
+        "label_suffix": [[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]
         "decimal_places": 3
     }
 }
