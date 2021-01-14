@@ -1,4 +1,4 @@
-Welcome to the graphene Wiki. Here's an example graph:
+Welcome to the graphene Wiki. Here's an example line graph:
 
 [[https://github.com/krystal/graphene/blob/master/examples/images/diagram.png]]
 
