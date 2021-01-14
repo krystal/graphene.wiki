@@ -2,7 +2,7 @@
 
 ### GrapheneEngine
 
-`addLinegraph(element, properties, data, axisFormatter, informationFormatter)` - adds a linegraph to the engine that is positioned in _element_ with defined _properties_, displaying _data_, axis labels formatting (dependent on interval) handled by _axisFormatter_ and information label formatting handled by _informationFormatter_
+`addLinegraph(element, properties, data, axisFormatter, informationFormatter), addBargraph(element, properties, data, axisFormatter, informationFormatter)` - adds a line/bar graph to the engine that is positioned in _element_ with defined _properties_, displaying _data_, axis labels formatting (dependent on interval) handled by _axisFormatter_ and information label formatting handled by _informationFormatter_
 
 >`axisFormatter(value, interval)` - value is the raw X value, interval is the distance between this label and the next one on the X axis, function should return a string to be displayed below the X axis
 >
