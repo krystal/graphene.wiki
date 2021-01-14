@@ -1,34 +1,24 @@
-## Fields
+# Fields
 
 JSON is used to define the properties of the graph. When any required properties are absent defaults will be provided. When no properties are defined at all, the graph has a viewport that spans the entire dataset, labels on the y axis without units and all user interaction disabled, which may be preferable for some applications.
 
-### root
-
-`graph_drawing_method` (_string_) - choose from _lines_, _curves_ or _splines_
+## Linegraphs and Bargraphs
 
 ### flags
 
 `highlight_enabled` (_boolean_) - when set to true, an information panel and visual indicators are displayed as the user moves the cursor over the graph
 
-`scroll_enabled` (_boolean_) - when set to true, and only a subset of data is being displayed, the user can scroll the graph horizontally
-
-`zoom_enabled` (_boolean_) - when set to true, users can define their own viewport that displays a subset of data
-
-`graph_gradient_colour` (_boolean_) - when set to true, the gradient under the graph will fade to another colour, rather than transparent
-
-`graph_gradient_horizontal` (_boolean_) - when set to true, the gradient under the graph will go from left to right rather than top to bottom
-
 `hide_horizontal_axis` (_boolean_) - when set to true, the x-axis labels will not be shown
 
 `hide_vertical_axes` (_boolean_) - when set to true, the y-axis and u-axis labels will not be shown
-
-`show_data_points` (_boolean_) - when set to true, each data point will be shown on the graph
 
 ### x_axis
 
 `min` (_integer_) - the start of the x_axis viewport, defaults to zero if not set
 
 `max` (_integer_) - the end of the x_axis viewport, defaults to the length of the data minus one
+
+`markers` (_array_) - annotations that can be placed at points along the graph
 
 ### y_axis
 
@@ -52,6 +42,44 @@ JSON is used to define the properties of the graph. When any required properties
 
 `decimal_places` (_integer_) - the maximum number of decimal places to display on a u_axis label, defaults to 0 if not set
 
+## Linegraphs
+
+### root
+
+`graph_drawing_method` (_string_) - choose from _lines_, _curves_ or _splines_
+
+### flags
+
+`scroll_enabled` (_boolean_) - when set to true, and only a subset of data is being displayed, the user can scroll the graph horizontally
+
+`zoom_enabled` (_boolean_) - when set to true, users can define their own viewport that displays a subset of data
+
+`graph_gradient_colour` (_boolean_) - when set to true, the gradient under the graph will fade to another colour, rather than transparent
+
+`graph_gradient_horizontal` (_boolean_) - when set to true, the gradient under the graph will go from left to right rather than top to bottom
+
+`show_data_points` (_boolean_) - when set to true, each data point will be shown on the graph
+
+## Bargraphs
+
+### flags
+
+`draw_lines_of_best_fit` (_boolean_) - when set to true, a line of best fit will be plotted for each dataset
+
+### x_axis
+
+`projected_index` (_integer_) - denotes the start of projected data, all data beyond this zero based index will be treated differently
+
+### u_axis
+
+`offset_index` (_integer_) - a zero based index which denotes where the u_axis data begins in relation to the x_axis
+
+### Note about markers
+
+>Markers are defined as arrays. Each member of the array is in turn another array, consisting of two elements. The first element is an integer defining the zero based index on the x_axis where the marker will be positioned and the second element is a string, the annotation text itself. 
+
+### Note about label suffixes
+
 >Label suffixes are defined as arrays for flexibility. Each member of the array is in turn another array, consisting of two elements. The first element is an integer that defines the exclusive upper limit that the suffix should be applied to and the second element is a string, the suffix itself.
 >
 >If the suffix is to be applied indiscriminately to each label then, in the case of things like percentages:
@@ -62,7 +90,13 @@ JSON is used to define the properties of the graph. When any required properties
 >
 >`[[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]`
 
-## Example
+### Note about projected data
+
+>Projected data is treated differently to the rest of the data, the colour of the bars will be 50% transparent and the lines of best fit will become dashed.
+
+## Examples
+
+### Linegraph
 
 ```
 {
@@ -96,3 +130,5 @@ JSON is used to define the properties of the graph. When any required properties
     }
 }
 ```
+
+### Bargraph
