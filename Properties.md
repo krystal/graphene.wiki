@@ -74,11 +74,13 @@ JSON is used to define the properties of the graph. When any required properties
 
 `offset_index` (_integer_) - a zero based index which denotes where the u_axis data begins in relation to the x_axis
 
-### Note about markers
+## Notes
+
+### About markers
 
 >Markers are defined as arrays. Each member of the array is in turn another array, consisting of two elements. The first element is an integer defining the zero based index on the x_axis where the marker will be positioned and the second element is a string, the annotation text itself. 
 
-### Note about label suffixes
+### About label suffixes
 
 >Label suffixes are defined as arrays for flexibility. Each member of the array is in turn another array, consisting of two elements. The first element is an integer that defines the exclusive upper limit that the suffix should be applied to and the second element is a string, the suffix itself.
 >
@@ -90,7 +92,7 @@ JSON is used to define the properties of the graph. When any required properties
 >
 >`[[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]`
 
-### Note about projected data
+### About projected data
 
 >Projected data is treated differently to the rest of the data, the colour of the bars will be 50% transparent and the lines of best fit will become dashed.
 
