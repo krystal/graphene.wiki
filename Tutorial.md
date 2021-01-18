@@ -1,6 +1,6 @@
 Follow these steps to draw this graph using Graphene:
 
-[[https://github.com/krystal/graphene/blob/master/examples/images/example_graph.png]]
+[[https://github.com/krystal/graphene/blob/master/examples/images/tutorial_graph.png]]
 
 ## Installation
 
