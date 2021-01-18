@@ -115,7 +115,8 @@ JSON is used to define the properties of the graph. When any required properties
     },
     "x_axis": {
         "min": 7,
-        "max": 14
+        "max": 14,
+        "markers": [[2,"first line of text"],[2,"second line of text"],[4,"insert text here"]]
     },
     "y_axis": {
         "base": 10,
@@ -134,3 +135,34 @@ JSON is used to define the properties of the graph. When any required properties
 ```
 
 ### Bargraph
+
+```
+{
+    "flags": {
+        "highlight_enabled": true,
+        "hide_horizontal_axis": true,
+        "hide_vertical_axes": true,
+        "draw_lines_of_best_fit": true
+    },
+    "x_axis": {
+        "min": 7,
+        "max": 14,
+        "markers": [[2,"first line of text"],[2,"second line of text"],[4,"insert text here"]],
+        "projected_index: 4
+    },
+    "y_axis": {
+        "base": 10,
+        "min": 10,
+        "max": 40,
+        "label_prefix": "",
+        "label_suffix": [[0, "°C"]]
+    },
+    "u_axis": {
+        "base": 2,
+        "label_prefix": "",
+        "label_suffix": [[1000, " B/s"], [1000000, " kB/s"], [1000000000, " mB/s"]
+        "decimal_places": 3,
+        "offset_index": 1
+    }
+}
+```
