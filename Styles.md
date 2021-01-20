@@ -84,6 +84,7 @@ The stroke width used to draw lines on the graph (_decimal_):
 ### Colours
 
 ```
+--colours-vertical-lines: #EAEAEA;
 --colours-selection-box: #00FF00;
 --colours-data-point-inner: #10EDD4;
 --colours-data-point-outer: #10EDD4;
