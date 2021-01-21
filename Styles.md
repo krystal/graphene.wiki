@@ -10,7 +10,7 @@ The alpha value to apply to colours used in the graph (_decimal_):
 
 ```
 --alphas-background: 0.5;
---alphas-information-panel: 0.75;
+--alphas-information-panel: 1;
 ```
 
 ### Colours
@@ -18,20 +18,19 @@ The alpha value to apply to colours used in the graph (_decimal_):
 The colour used to draw components of the graph (_hex colour_):
 
 ```
---colours-axes-labels: #EEEEEE;
+--colours-axes-labels: #858585;
 --colours-background: #19283F;
 --colours-highlight-indicator: #E0DEFF;
---colours-horizontal-lines: #555555;
+--colours-horizontal-lines: #EAEAEA;
 --colours-marker: #000000;
 --colours-information-heading: #FFFFFF;
---colours-information-panel: #333333;
+--colours-information-panel: #000000;
 --colours-information-sentences: #FFFFFF;
 
---colours-data-axis: #E0DEFF;
---colours-data-0: #FF0000;
---colours-data-1: #00FF00;
---colours-data-2: #0000FF;
---colours-data-3: #FFFF00;
+--colours-data-axis: #EAEAEA;
+--colours-data-0: #826AF9;
+--colours-data-1: #2D99FF;
+--colours-data-2: #F97B37;
 ```
 
 ### Fonts
@@ -40,14 +39,14 @@ The font family, size and weight used to draw labels on the graph (_string_, _in
 
 ```
 --fonts-axes-labels-family: "Arial";
---fonts-axes-labels-size: 13;
---fonts-axes-labels-weight: normal;
+--fonts-axes-labels-size: 10;
+--fonts-axes-labels-weight: 500;
 --fonts-information-heading-family: "Arial";
---fonts-information-heading-size: 13;
---fonts-information-heading-weight: bold;
+--fonts-information-heading-size: 12;
+--fonts-information-heading-weight: 700;
 --fonts-information-sentences-family: "Arial";
---fonts-information-sentences-size: 13;
---fonts-information-sentences-weight: normal;
+--fonts-information-sentences-size: 12;
+--fonts-information-sentences-weight: 500;
 ```
 
 ### Radii
@@ -55,8 +54,8 @@ The font family, size and weight used to draw labels on the graph (_string_, _in
 The radius used to draw circles on the graph (_decimal_):
 
 ```
---radii-data-highlight-indicator: 4;
---radii-highlight-indicator: 2;
+--radii-data-highlight-indicator: 3;
+--radii-highlight-indicator: 3;
 --radii-information-panel-border: 10;
 ```
 
@@ -65,9 +64,9 @@ The radius used to draw circles on the graph (_decimal_):
 The stroke width used to draw lines on the graph (_decimal_):
 
 ```
---widths-data: 1.5;
---widths-data-highlight-indicator: 4;
---widths-highlight-indicator: 2;
+--widths-data: 4;
+--widths-data-highlight-indicator: 10;
+--widths-highlight-indicator: 3;
 --widths-marker: 2;
 ```
 
@@ -77,7 +76,7 @@ The stroke width used to draw lines on the graph (_decimal_):
 
 ```
 --alphas-selection-box: 0.25;
---alphas-under-graph: 0.5;
+--alphas-under-graph: 0.75;
 --alphas-data-point: 0.25;
 ```
 
@@ -89,22 +88,21 @@ The stroke width used to draw lines on the graph (_decimal_):
 --colours-data-point-inner: #10EDD4;
 --colours-data-point-outer: #10EDD4;
 
---colours-data-stop-0: #FFFF00;
---colours-data-stop-1: #0000FF;
---colours-data-stop-2: #00FF00;
---colours-data-stop-3: #FF0000;
+--colours-data-stop-0: #FFFFFF;
+--colours-data-stop-1: #FFFFFF;
+--colours-data-stop-2: #FFFFFF;
 ```
 
 ### Radii
 
 ```
---radii-data-point: 2;
+--radii-data-point: 3;
 ```
 
 ### Widths
 
 ```
---widths-data-point: 4;
+--widths-data-point: 10;
 ```
 
 ## Bargraphs
